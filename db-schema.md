@@ -10,6 +10,7 @@
     "dnwaodnafja",
     "dwaodjiawoij"
   ],
+  "amount": 0
   "funds": 0,
   "fundsVisible": false,
   "requestsToWithdraw": [
