@@ -28,6 +28,7 @@
 ```json
 {
 "wallet": []
+"name": null
 "myFunds": []
 "joinedFunds": []
 }
